@@ -1,0 +1,53 @@
+# Terraform state files
+
+*.tfstate
+*.tfstate.*
+
+# Terraform lock file (optional to ignore, keep if you want reproducibility)
+
+# .terraform.lock.hcl
+
+# Terraform directory
+
+.terraform/
+
+# Variable files (may contain secrets)
+
+*.tfvars
+*.tfvars.json
+
+# Crash logs
+
+crash.log
+
+# Sensitive override files
+
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration files
+
+.terraformrc
+terraform.rc
+
+# OS / Editor files
+
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Logs
+
+*.log
+
+# Node modules (for k6 or JS tools if added)
+
+node_modules/
+
+# Backup files
+
+*.backup
